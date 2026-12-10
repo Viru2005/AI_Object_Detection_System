@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# Detection history
+reports/detection_history.json
+
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
